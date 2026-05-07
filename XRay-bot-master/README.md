@@ -307,10 +307,3 @@ vless://{client_id}@{host}:{port}?type=tcp&security=reality&pbk={public_key}&fp=
 ---
 
 *Для дополнительной информации обращайтесь к документации [aiogram](https://docs.aiogram.dev/en/latest/) и [3X-UI](https://github.com/MHSanaei/3x-ui/wiki).*
-
----
-
-| Demo - Полностью функциональный бот                    | Связь с разработчиком                            |
-| ------------------------------------------------------ | ------------------------------------------------ |
-| Telegram: [@Dekim_vpn_bot](https://t.me/Dekim_vpn_bot) | Telegram: [@QueenDek1m](https://t.me/QueenDek1m) |
-|                                                        | Discord: `from_russia_with_love`                 |
